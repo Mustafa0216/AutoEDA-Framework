@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+eda_output/
+titanic_eda_report/
+*.pdf
+.DS_Store
